@@ -23,6 +23,20 @@ Il programma pone domande mirate per restringere il campo e dedurre a quale pers
 
 ---
 
+## Dipendenze
+
+pip install scikit-learn pandas matplotlib rich
+
+---
+
+## Come runnarlo
+
+git clone [https://github.com/Slokovich/AkinatorHP.git](https://github.com/Slokovich/AkinatorHP.git)
+cd AkinatorHP
+python src/main.py
+
+---
+
 ## Struttura del progetto
 
 ```text
@@ -37,12 +51,3 @@ src/
 ├── questions.py               # dizionario {colonna: domanda}
 └── ui.py			# Abbellimenti estetici
 
-## Dipendenze
-
-pip install scikit-learn pandas matplotlib rich
-
-## Come runnarlo
-
-git clone [https://github.com/Slokovich/AkinatorHP.git](https://github.com/Slokovich/AkinatorHP.git)
-cd AkinatorHP
-python src/main.py
