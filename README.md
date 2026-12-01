@@ -3,6 +3,8 @@
 Un'applicazione console in **Python** ispirata al gioco **Akinator**, ambientata nell'universo di **Harry Potter**.  
 Il programma pone domande mirate per restringere il campo e dedurre a quale personaggio stai pensando.
 
+Progetto di gruppo fatto da Elisa Locchi, Alice Fulli, Grazia Pagliara.
+
 ---
 
 ## Caratteristiche
