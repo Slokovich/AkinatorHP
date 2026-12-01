@@ -32,7 +32,9 @@ pip install scikit-learn pandas matplotlib rich
 ## Come runnarlo
 
 git clone [https://github.com/Slokovich/AkinatorHP.git](https://github.com/Slokovich/AkinatorHP.git)
+
 cd AkinatorHP
+
 python src/main.py
 
 ---
